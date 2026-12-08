@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" role="img" aria-label="Ilustrasi tas belanja berisi barang bekas">
+  <ellipse cx="210" cy="292" rx="150" ry="14" fill="#0f5fd1" opacity=".12"/>
+  <rect x="108" y="64" width="70" height="92" rx="6" fill="#fff" stroke="#0b4cb0" stroke-width="5" transform="rotate(-8 143 110)"/>
+  <rect x="120" y="76" width="46" height="8" rx="3" fill="#bcd5ff" transform="rotate(-8 143 110)"/>
+  <rect x="120" y="92" width="34" height="8" rx="3" fill="#bcd5ff" transform="rotate(-8 143 110)"/>
+  <rect x="190" y="40" width="112" height="76" rx="8" fill="#fff" stroke="#0b4cb0" stroke-width="5"/>
+  <rect x="202" y="52" width="88" height="48" rx="4" fill="#dbe9ff"/>
+  <path d="M184 124h124" stroke="#0b4cb0" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="324" cy="92" r="26" fill="#fff" stroke="#0b4cb0" stroke-width="5"/>
+  <path d="M324 76v16l10 6" fill="none" stroke="#0f5fd1" stroke-width="5" stroke-linecap="round"/>
+  <path d="M88 142h244l-18 138a14 14 0 0 1-14 12H120a14 14 0 0 1-14-12z" fill="#0f5fd1"/>
+  <path d="M88 142h244l-4 30H92z" fill="#0b4cb0"/>
+  <path d="M160 142c0-34 12-52 50-52s50 18 50 52" fill="none" stroke="#0a3d8f" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="210" cy="224" r="40" fill="#fff"/>
+  <path d="M190 214h38l-9-9M230 234h-38l9 9" fill="none" stroke="#0f5fd1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M360 70l14-8M366 96l16 2M352 46l6-14" stroke="#2b7cf0" stroke-width="5" stroke-linecap="round"/>
+</svg>
